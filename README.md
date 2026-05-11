@@ -158,5 +158,5 @@ This thesis explores how NLP and deep learning can be used to:
 
 ## Author
 
-**Andre Bautista**
+**Mark Garrido**
 BS Computer Science — University of the East - Caloocan
